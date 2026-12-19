@@ -1,0 +1,9 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC0620.lean ===
+'ContactForm.pass_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactForm.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactForm.joint_vacancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactForm.relative_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactForm.reciprocal_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc0620.py) ===
+PASS  Fock algebra, two-position identity, exchange signs, mass factors
